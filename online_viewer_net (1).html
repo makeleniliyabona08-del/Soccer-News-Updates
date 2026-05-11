@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Soccer News App</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #e9e9e9;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* PHONE CONTAINER */
+        .app {
+            width: 360px;
+            height: 100vh;
+            background: white;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* TOP BAR */
+        .topbar {
+            background: #111;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* CONTENT */
+        .content {
+            flex: 1;
+            padding: 15px;
+            overflow-y: auto;
+        }
+
+        .card {
+            background: #f5f5f5;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+
+        .card img {
+            width: 40px;
+            height: 40px;
+        }
+
+        /* BOTTOM NAV */
+        .bottom-nav {
+            display: flex;
+            justify-content: space-around;
+            background: #111;
+            color: white;
+            padding: 10px 0;
+            font-size: 12px;
+        }
+
+        .nav-item {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="topbar">
+        Soccer News App
+    </div>
+
+    <div class="content">
+
+        <div class="card">
+            <p><b>Latest Updates</b></p>
+        </div>
+
+        <a href="city.html" style="text-decoration:none; color:black;">
+            <div class="card">
+                <img src="city.png">
+                <div>Manchester City</div>
+            </div>
+        </a>
+
+        <a href="chiefs.html" style="text-decoration:none; color:black;">
+            <div class="card">
+                <img src="chiefs.png">
+                <div>Kaizer Chiefs</div>
+            </div>
+        </a>
+
+        <a href="barca.html" style="text-decoration:none; color:black;">
+            <div class="card">
+                <img src="barca.png">
+                <div>Barcelona</div>
+            </div>
+        </a>
+
+    </div>
+
+    <div class="bottom-nav">
+        <div class="nav-item">Home</div>
+        <div class="nav-item">News</div>
+        <div class="nav-item">Teams</div>
+        <div class="nav-item">Transfers</div>
+    </div>
+
+</div>
+
+</body>
+</html>
